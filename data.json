@@ -436,29 +436,29 @@
       {
         "nom": "Cerveaux_lents",
         "couleur": "#e9a6a3",
-        "total": 365
+        "total": 582
       },
       {
         "nom": "La_vague",
         "couleur": "#335b9c",
-        "total": 316
+        "total": 459
       },
       {
         "nom": "Bouzelouf",
         "couleur": "#a96127",
-        "total": 361
+        "total": 552
       }
     ],
     "eleves": [
       {
         "numéro": "2G301",
-        "points": 34,
+        "points": 55,
         "maison": "Cerveaux_lents",
         "couleur": "#e9a6a3"
       },
       {
         "numéro": "2G302",
-        "points": 14,
+        "points": 25,
         "maison": "La_vague",
         "couleur": "#335b9c"
       },
@@ -470,13 +470,13 @@
       },
       {
         "numéro": "2G304",
-        "points": 24,
+        "points": 41,
         "maison": "Cerveaux_lents",
         "couleur": "#e9a6a3"
       },
       {
         "numéro": "2G305",
-        "points": 32,
+        "points": 54,
         "maison": "Cerveaux_lents",
         "couleur": "#e9a6a3"
       },
@@ -488,25 +488,25 @@
       },
       {
         "numéro": "2G307",
-        "points": 34,
+        "points": 59,
         "maison": "Bouzelouf",
         "couleur": "#a96127"
       },
       {
         "numéro": "2G308",
-        "points": 45,
+        "points": 69,
         "maison": "Cerveaux_lents",
         "couleur": "#e9a6a3"
       },
       {
         "numéro": "2G309",
-        "points": 44,
+        "points": 66,
         "maison": "Bouzelouf",
         "couleur": "#a96127"
       },
       {
         "numéro": "2G310",
-        "points": 58,
+        "points": 84,
         "maison": "Bouzelouf",
         "couleur": "#a96127"
       },
@@ -518,61 +518,61 @@
       },
       {
         "numéro": "2G312",
-        "points": 44,
+        "points": 70,
         "maison": "Cerveaux_lents",
         "couleur": "#e9a6a3"
       },
       {
         "numéro": "2G313",
-        "points": 48,
+        "points": 74,
         "maison": "La_vague",
         "couleur": "#335b9c"
       },
       {
         "numéro": "2G314",
-        "points": 46,
+        "points": 66,
         "maison": "Bouzelouf",
         "couleur": "#a96127"
       },
       {
         "numéro": "2G315",
-        "points": 32,
+        "points": 56,
         "maison": "La_vague",
         "couleur": "#335b9c"
       },
       {
         "numéro": "2G316",
-        "points": 21,
+        "points": 41,
         "maison": "Cerveaux_lents",
         "couleur": "#e9a6a3"
       },
       {
         "numéro": "2G317",
-        "points": 19,
+        "points": 30,
         "maison": "Bouzelouf",
         "couleur": "#a96127"
       },
       {
         "numéro": "2G318",
-        "points": 35,
+        "points": 55,
         "maison": "Cerveaux_lents",
         "couleur": "#e9a6a3"
       },
       {
         "numéro": "2G320",
-        "points": 27,
+        "points": 55,
         "maison": "La_vague",
         "couleur": "#335b9c"
       },
       {
         "numéro": "2G321",
-        "points": 27,
+        "points": 49,
         "maison": "La_vague",
         "couleur": "#335b9c"
       },
       {
         "numéro": "2G322",
-        "points": 21,
+        "points": 37,
         "maison": "La_vague",
         "couleur": "#335b9c"
       },
@@ -584,49 +584,49 @@
       },
       {
         "numéro": "2G324",
-        "points": 27,
+        "points": 47,
         "maison": "Cerveaux_lents",
         "couleur": "#e9a6a3"
       },
       {
         "numéro": "2G325",
-        "points": 52,
+        "points": 78,
         "maison": "Cerveaux_lents",
         "couleur": "#e9a6a3"
       },
       {
         "numéro": "2G326",
-        "points": 30,
+        "points": 48,
         "maison": "Bouzelouf",
         "couleur": "#a96127"
       },
       {
         "numéro": "2G327",
-        "points": 51,
+        "points": 72,
         "maison": "Cerveaux_lents",
         "couleur": "#e9a6a3"
       },
       {
         "numéro": "2G328",
-        "points": 34,
+        "points": 56,
         "maison": "Bouzelouf",
         "couleur": "#a96127"
       },
       {
         "numéro": "2G329",
-        "points": 30,
+        "points": 51,
         "maison": "Bouzelouf",
         "couleur": "#a96127"
       },
       {
         "numéro": "2G330",
-        "points": 62,
+        "points": 78,
         "maison": "La_vague",
         "couleur": "#335b9c"
       },
       {
         "numéro": "2G319",
-        "points": 27,
+        "points": 53,
         "maison": "Bouzelouf",
         "couleur": "#a96127"
       }
