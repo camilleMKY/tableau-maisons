@@ -637,197 +637,197 @@
       {
         "nom": "Baetmanne",
         "couleur": "#fecd06",
-        "total": 345
+        "total": 597
       },
       {
         "nom": "Synetron",
         "couleur": "#6ca840",
-        "total": 401
+        "total": 649
       },
       {
         "nom": "Les_chercheurs_sans_blouse",
         "couleur": "#5541b5",
-        "total": 412
+        "total": 677
       }
     ],
     "eleves": [
       {
         "numéro": "1G101",
-        "points": 47,
+        "points": 71,
         "maison": "Baetmanne",
         "couleur": "#fecd06"
       },
       {
         "numéro": "1G102",
-        "points": 36,
+        "points": 60,
         "maison": "Baetmanne",
         "couleur": "#fecd06"
       },
       {
         "numéro": "1G103",
-        "points": 33,
+        "points": 59,
         "maison": "Baetmanne",
         "couleur": "#fecd06"
       },
       {
         "numéro": "1G104",
-        "points": 38,
+        "points": 64,
         "maison": "Synetron",
         "couleur": "#6ca840"
       },
       {
         "numéro": "1G105",
-        "points": 20,
+        "points": 48,
         "maison": "Baetmanne",
         "couleur": "#fecd06"
       },
       {
         "numéro": "1G106",
-        "points": 52,
+        "points": 81,
         "maison": "Baetmanne",
         "couleur": "#fecd06"
       },
       {
         "numéro": "1G107",
-        "points": 17,
+        "points": 41,
         "maison": "Synetron",
         "couleur": "#6ca840"
       },
       {
         "numéro": "1G108",
-        "points": 12,
+        "points": 30,
         "maison": "Baetmanne",
         "couleur": "#fecd06"
       },
       {
         "numéro": "1G109",
-        "points": 45,
+        "points": 72,
         "maison": "Synetron",
         "couleur": "#6ca840"
       },
       {
         "numéro": "1G110",
-        "points": 36,
+        "points": 66,
         "maison": "Les_chercheurs_sans_blouse",
         "couleur": "#5541b5"
       },
       {
         "numéro": "1G111",
-        "points": 35,
+        "points": 61,
         "maison": "Synetron",
         "couleur": "#6ca840"
       },
       {
         "numéro": "1G112",
-        "points": 57,
+        "points": 86,
         "maison": "Synetron",
         "couleur": "#6ca840"
       },
       {
         "numéro": "1G113",
-        "points": 37,
+        "points": 56,
         "maison": "Synetron",
         "couleur": "#6ca840"
       },
       {
         "numéro": "1G114",
-        "points": 31,
+        "points": 56,
         "maison": "Baetmanne",
         "couleur": "#fecd06"
       },
       {
         "numéro": "1G115",
-        "points": 44,
+        "points": 72,
         "maison": "Les_chercheurs_sans_blouse",
         "couleur": "#5541b5"
       },
       {
         "numéro": "1G116",
-        "points": 49,
+        "points": 76,
         "maison": "Synetron",
         "couleur": "#6ca840"
       },
       {
         "numéro": "1G117",
-        "points": 18,
-        "maison": "Les_chercheurs_sans_blouse",
-        "couleur": "#5541b5"
-      },
-      {
-        "numéro": "1G118",
-        "points": 50,
-        "maison": "Les_chercheurs_sans_blouse",
-        "couleur": "#5541b5"
-      },
-      {
-        "numéro": "1G119",
-        "points": 40,
-        "maison": "Les_chercheurs_sans_blouse",
-        "couleur": "#5541b5"
-      },
-      {
-        "numéro": "1G120",
-        "points": 42,
-        "maison": "Synetron",
-        "couleur": "#6ca840"
-      },
-      {
-        "numéro": "1G121",
-        "points": 54,
-        "maison": "Les_chercheurs_sans_blouse",
-        "couleur": "#5541b5"
-      },
-      {
-        "numéro": "1G122",
-        "points": 34,
-        "maison": "Synetron",
-        "couleur": "#6ca840"
-      },
-      {
-        "numéro": "1G123",
-        "points": 47,
-        "maison": "Synetron",
-        "couleur": "#6ca840"
-      },
-      {
-        "numéro": "1G124",
-        "points": 48,
-        "maison": "Les_chercheurs_sans_blouse",
-        "couleur": "#5541b5"
-      },
-      {
-        "numéro": "1G125",
-        "points": 40,
-        "maison": "Baetmanne",
-        "couleur": "#fecd06"
-      },
-      {
-        "numéro": "1G126",
-        "points": 46,
-        "maison": "Baetmanne",
-        "couleur": "#fecd06"
-      },
-      {
-        "numéro": "1G127",
-        "points": 46,
-        "maison": "Les_chercheurs_sans_blouse",
-        "couleur": "#5541b5"
-      },
-      {
-        "numéro": "1G128",
         "points": 37,
         "maison": "Les_chercheurs_sans_blouse",
         "couleur": "#5541b5"
       },
       {
+        "numéro": "1G118",
+        "points": 76,
+        "maison": "Les_chercheurs_sans_blouse",
+        "couleur": "#5541b5"
+      },
+      {
+        "numéro": "1G119",
+        "points": 70,
+        "maison": "Les_chercheurs_sans_blouse",
+        "couleur": "#5541b5"
+      },
+      {
+        "numéro": "1G120",
+        "points": 65,
+        "maison": "Synetron",
+        "couleur": "#6ca840"
+      },
+      {
+        "numéro": "1G121",
+        "points": 83,
+        "maison": "Les_chercheurs_sans_blouse",
+        "couleur": "#5541b5"
+      },
+      {
+        "numéro": "1G122",
+        "points": 57,
+        "maison": "Synetron",
+        "couleur": "#6ca840"
+      },
+      {
+        "numéro": "1G123",
+        "points": 71,
+        "maison": "Synetron",
+        "couleur": "#6ca840"
+      },
+      {
+        "numéro": "1G124",
+        "points": 76,
+        "maison": "Les_chercheurs_sans_blouse",
+        "couleur": "#5541b5"
+      },
+      {
+        "numéro": "1G125",
+        "points": 66,
+        "maison": "Baetmanne",
+        "couleur": "#fecd06"
+      },
+      {
+        "numéro": "1G126",
+        "points": 72,
+        "maison": "Baetmanne",
+        "couleur": "#fecd06"
+      },
+      {
+        "numéro": "1G127",
+        "points": 69,
+        "maison": "Les_chercheurs_sans_blouse",
+        "couleur": "#5541b5"
+      },
+      {
+        "numéro": "1G128",
+        "points": 64,
+        "maison": "Les_chercheurs_sans_blouse",
+        "couleur": "#5541b5"
+      },
+      {
         "numéro": "1G129",
-        "points": 28,
+        "points": 54,
         "maison": "Baetmanne",
         "couleur": "#fecd06"
       },
       {
         "numéro": null,
-        "points": 39,
+        "points": 64,
         "maison": "Les_chercheurs_sans_blouse",
         "couleur": "#5541b5"
       }
