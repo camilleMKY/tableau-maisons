@@ -647,7 +647,7 @@
       {
         "nom": "Les_chercheurs_sans_blouse",
         "couleur": "#5541b5",
-        "total": 782
+        "total": 802
       }
     ],
     "eleves": [
@@ -815,7 +815,7 @@
       },
       {
         "numéro": "1G128",
-        "points": 64,
+        "points": 84,
         "maison": "Les_chercheurs_sans_blouse",
         "couleur": "#5541b5"
       },
