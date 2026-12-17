@@ -637,7 +637,7 @@
       {
         "nom": "Baetmanne",
         "couleur": "#fecd06",
-        "total": 697
+        "total": 727
       },
       {
         "nom": "Synetron",
@@ -653,7 +653,7 @@
     "eleves": [
       {
         "numéro": "1G101",
-        "points": 131,
+        "points": 161,
         "maison": "Baetmanne",
         "couleur": "#fecd06"
       },
