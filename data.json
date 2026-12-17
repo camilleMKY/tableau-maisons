@@ -637,23 +637,23 @@
       {
         "nom": "Baetmanne",
         "couleur": "#fecd06",
-        "total": 597
+        "total": 657
       },
       {
         "nom": "Synetron",
         "couleur": "#6ca840",
-        "total": 649
+        "total": 739
       },
       {
         "nom": "Les_chercheurs_sans_blouse",
         "couleur": "#5541b5",
-        "total": 677
+        "total": 782
       }
     ],
     "eleves": [
       {
         "numéro": "1G101",
-        "points": 71,
+        "points": 121,
         "maison": "Baetmanne",
         "couleur": "#fecd06"
       },
@@ -713,13 +713,13 @@
       },
       {
         "numéro": "1G111",
-        "points": 61,
+        "points": 66,
         "maison": "Synetron",
         "couleur": "#6ca840"
       },
       {
         "numéro": "1G112",
-        "points": 86,
+        "points": 101,
         "maison": "Synetron",
         "couleur": "#6ca840"
       },
@@ -731,13 +731,13 @@
       },
       {
         "numéro": "1G114",
-        "points": 56,
+        "points": 66,
         "maison": "Baetmanne",
         "couleur": "#fecd06"
       },
       {
         "numéro": "1G115",
-        "points": 72,
+        "points": 102,
         "maison": "Les_chercheurs_sans_blouse",
         "couleur": "#5541b5"
       },
@@ -749,7 +749,7 @@
       },
       {
         "numéro": "1G117",
-        "points": 37,
+        "points": 47,
         "maison": "Les_chercheurs_sans_blouse",
         "couleur": "#5541b5"
       },
@@ -773,19 +773,19 @@
       },
       {
         "numéro": "1G121",
-        "points": 83,
+        "points": 93,
         "maison": "Les_chercheurs_sans_blouse",
         "couleur": "#5541b5"
       },
       {
         "numéro": "1G122",
-        "points": 57,
+        "points": 62,
         "maison": "Synetron",
         "couleur": "#6ca840"
       },
       {
         "numéro": "1G123",
-        "points": 71,
+        "points": 136,
         "maison": "Synetron",
         "couleur": "#6ca840"
       },
@@ -809,7 +809,7 @@
       },
       {
         "numéro": "1G127",
-        "points": 69,
+        "points": 124,
         "maison": "Les_chercheurs_sans_blouse",
         "couleur": "#5541b5"
       },
